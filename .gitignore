@@ -1,0 +1,5 @@
+target/
+node_modules/
+fonts/NotoSansSC-Regular.ttf
+*.png
+outputs/
